@@ -13,7 +13,7 @@ const Hero = () => {
 
         {/* Hero Content */}
         <div className="w-full max-w-5xl text-white">
-          <h1 className="text-4xl md:text-6xl w-[600px] font-semibold mb-4">
+          <h1 className="text-4xl md:text-6xl md:w-[600px] font-semibold mb-4">
             Wonder Real Estate Management
           </h1>
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between text-lg md:text-xl mb-8">
